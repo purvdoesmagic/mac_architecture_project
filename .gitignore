@@ -6,3 +6,11 @@ waveforms/
 *.log
 *.str
 *.tmp
+# Vivado generated output (rebuilt by the tools)
+.Xil/
+*.runs/
+*.cache/
+*.gen/
+*.sim/
+*.hw/
+*.ip_user_files/
