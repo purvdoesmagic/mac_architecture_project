@@ -7,13 +7,13 @@ module mac_top
     parameter ACC_WIDTH = (2*WIDTH)
 )
 (
-    input                             clk,
-    input                             rst,
-    input                             valid_in,
-    input signed [WIDTH-1:0]          a,
-    input signed [WIDTH-1:0]          b,
-    output signed [ACC_WIDTH-1:0]     acc_out,
-    output                            overflow_flag
+    input wire                             clk,
+    input wire                             rst,
+    input wire                             valid_in,
+    input wire signed [WIDTH-1:0]          a,
+    input wire signed [WIDTH-1:0]          b,
+    output wire signed [ACC_WIDTH-1:0]     acc_out,
+    output wire                            overflow_flag
 );
 
     wire signed [ACC_WIDTH-1:0] product;

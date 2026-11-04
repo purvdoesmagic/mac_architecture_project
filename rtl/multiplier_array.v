@@ -6,9 +6,9 @@ module multiplier_array
     parameter WIDTH = 8
 )
 (
-    input  signed [WIDTH-1:0]       a,
-    input  signed [WIDTH-1:0]       b,
-    output signed [(2*WIDTH)-1:0]   product
+    input wire  signed [WIDTH-1:0]       a,
+    input wire  signed [WIDTH-1:0]       b,
+    output wire signed [(2*WIDTH)-1:0]   product
 );
 
     localparam PRODUCT_WIDTH = (2*WIDTH);

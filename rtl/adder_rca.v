@@ -6,10 +6,10 @@ module adder_rca
     parameter WIDTH = 8
 )
 (
-    input  signed [WIDTH-1:0] a,
-    input  signed [WIDTH-1:0] b,
-    output signed [WIDTH-1:0] sum,
-    output                    overflow
+    input wire  signed [WIDTH-1:0] a,
+    input wire  signed [WIDTH-1:0] b,
+    output wire signed [WIDTH-1:0] sum,
+    output wire                    overflow
 );
 
     wire [WIDTH:0] carry;

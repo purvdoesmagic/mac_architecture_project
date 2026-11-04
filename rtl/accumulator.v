@@ -7,10 +7,10 @@ module accumulator
     parameter ACC_WIDTH = (2*WIDTH)
 )
 (
-    input                             clk,
-    input                             rst,
-    input                             valid_in,
-    input signed [ACC_WIDTH-1:0]      product_in,
+    input wire                             clk,
+    input wire                             rst,
+    input wire                             valid_in,
+    input wire signed [ACC_WIDTH-1:0]      product_in,
     output reg signed [ACC_WIDTH-1:0] acc_out,
     output reg                        overflow_flag
 );
